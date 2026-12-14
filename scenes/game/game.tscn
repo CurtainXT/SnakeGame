@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scenes/game/game.gd" id="1_game"]
+[ext_resource type="Script" path="res://scenes/game/board.gd" id="2_board"]
+[ext_resource type="Script" path="res://scenes/game/snake.gd" id="3_snake"]
+[ext_resource type="Script" path="res://scenes/game/food.gd" id="4_food"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_game")
+
+[node name="Board" type="Node2D" parent="."]
+script = ExtResource("2_board")
+
+[node name="Snake" type="Node2D" parent="."]
+script = ExtResource("3_snake")
+
+[node name="Food" type="Node2D" parent="."]
+script = ExtResource("4_food")
+
+[node name="FxLayer" type="Node2D" parent="."]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(512, 384)

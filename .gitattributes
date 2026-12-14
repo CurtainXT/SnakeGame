@@ -1,0 +1,9 @@
+# 仓库内统一 LF（Godot 生成的 .tscn/.gd/.cfg 都是 LF）
+* text=auto eol=lf
+
+# 二进制资源，不做换行转换
+*.exe binary
+*.ico binary
+*.png binary
+*.ttf binary
+*.wav binary

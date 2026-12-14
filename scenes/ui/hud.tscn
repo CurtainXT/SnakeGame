@@ -1,0 +1,53 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/ui/hud.gd" id="1_hud"]
+[ext_resource type="Theme" path="res://assets/theme/snake_theme.tres" id="2_theme"]
+
+[node name="HUD" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_hud")
+
+[node name="Score" type="Label" parent="."]
+offset_left = 32.0
+offset_top = 12.0
+offset_right = 410.0
+offset_bottom = 64.0
+theme_override_font_sizes/font_size = 30
+text = "分数   0"
+
+[node name="High" type="Label" parent="."]
+offset_left = 410.0
+offset_top = 20.0
+offset_right = 700.0
+offset_bottom = 58.0
+theme_override_colors/font_color = Color(0.647059, 0.717647, 0.8, 1)
+theme_override_font_sizes/font_size = 20
+text = "最高分   0"
+horizontal_alignment = 1
+
+[node name="Speed" type="Label" parent="."]
+offset_left = 700.0
+offset_top = 20.0
+offset_right = 992.0
+offset_bottom = 58.0
+theme_override_colors/font_color = Color(0.647059, 0.717647, 0.8, 1)
+theme_override_font_sizes/font_size = 20
+text = "速度   x1"
+horizontal_alignment = 2
+
+[node name="Mute" type="Label" parent="."]
+visible = false
+offset_left = 700.0
+offset_top = 56.0
+offset_right = 992.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(0.960784, 0.568627, 0.364706, 1)
+theme_override_font_sizes/font_size = 16
+text = "已静音（按 M 恢复）"
+horizontal_alignment = 2

@@ -1,0 +1,21 @@
+# ---- Godot 4 ----
+.godot/
+/android/
+*.translation
+export_credentials.cfg
+
+# ---- 导出产物 ----
+build/
+*.pck
+*.zip
+
+# ---- 本地工具 / 会话缓存 ----
+.mcp/
+__pycache__/
+*.py[cod]
+*.tmp
+
+# ---- 系统 ----
+Thumbs.db
+desktop.ini
+.DS_Store

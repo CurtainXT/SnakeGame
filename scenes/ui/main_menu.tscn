@@ -1,0 +1,92 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/ui/main_menu.gd" id="1_menu"]
+[ext_resource type="Theme" path="res://assets/theme/snake_theme.tres" id="2_theme"]
+
+[node name="MainMenu" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_menu")
+
+[node name="Background" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.0431373, 0.054902, 0.078431, 1)
+
+[node name="Card" type="Panel" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -270.0
+offset_top = -228.0
+offset_right = 270.0
+offset_bottom = 228.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Center" type="VBoxContainer" parent="Card"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 34.0
+offset_right = -40.0
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="Card/Center"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.360784, 0.964706, 0.596078, 1)
+theme_override_font_sizes/font_size = 72
+text = "贪 吃 蛇"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Card/Center"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.470588, 0.54902, 0.636, 1)
+theme_override_font_sizes/font_size = 18
+text = "SNAKE  ·  GODOT 4.8"
+horizontal_alignment = 1
+
+[node name="HighScore" type="Label" parent="Card/Center"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.768627, 0.352941, 1)
+theme_override_font_sizes/font_size = 22
+text = "历史最高分   0"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="Card/Center"]
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PlayButton" type="Button" parent="Card/Center"]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "开 始 游 戏"
+
+[node name="QuitButton" type="Button" parent="Card/Center"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "退 出"
+
+[node name="Hint" type="Label" parent="Card/Center"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.470588, 0.54902, 0.636, 1)
+theme_override_font_sizes/font_size = 16
+text = "方向键 / WASD 移动   ·   ESC 暂停   ·   M 静音"
+horizontal_alignment = 1
