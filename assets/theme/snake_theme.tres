@@ -1,18 +1,18 @@
-[gd_resource type="Theme" load_steps=7 format=3]
+[gd_resource type="Theme" format=3 uid="uid://debvuo3pt745e"]
 
-[ext_resource type="FontFile" path="res://assets/fonts/NotoSansSC-VF.ttf" id="1_font"]
+[ext_resource type="FontFile" uid="uid://dsl50mnlsnle5" path="res://assets/fonts/NotoSansSC-VF.ttf" id="1_font"]
 
-[sub_resource type="StyleBoxFlat" id="btn_normal"]
+[sub_resource type="StyleBoxFlat" id="btn_focus"]
 content_margin_left = 28.0
 content_margin_top = 12.0
 content_margin_right = 28.0
 content_margin_bottom = 12.0
-bg_color = Color(0.109804, 0.164706, 0.211765, 1)
+bg_color = Color(0, 0, 0, 0)
 border_width_left = 2
 border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
-border_color = Color(0.243137, 0.847059, 0.545098, 1)
+border_color = Color(0.454902, 1, 0.694118, 0.7)
 corner_radius_top_left = 12
 corner_radius_top_right = 12
 corner_radius_bottom_right = 12
@@ -34,6 +34,22 @@ corner_radius_top_right = 12
 corner_radius_bottom_right = 12
 corner_radius_bottom_left = 12
 
+[sub_resource type="StyleBoxFlat" id="btn_normal"]
+content_margin_left = 28.0
+content_margin_top = 12.0
+content_margin_right = 28.0
+content_margin_bottom = 12.0
+bg_color = Color(0.109804, 0.164706, 0.211765, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.243137, 0.847059, 0.545098, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
 [sub_resource type="StyleBoxFlat" id="btn_pressed"]
 content_margin_left = 28.0
 content_margin_top = 12.0
@@ -45,22 +61,6 @@ border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
 border_color = Color(0.2, 0.65098, 0.423529, 1)
-corner_radius_top_left = 12
-corner_radius_top_right = 12
-corner_radius_bottom_right = 12
-corner_radius_bottom_left = 12
-
-[sub_resource type="StyleBoxFlat" id="btn_focus"]
-content_margin_left = 28.0
-content_margin_top = 12.0
-content_margin_right = 28.0
-content_margin_bottom = 12.0
-bg_color = Color(0, 0, 0, 0)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.454902, 1, 0.694118, 0.7)
 corner_radius_top_left = 12
 corner_radius_top_right = 12
 corner_radius_bottom_right = 12
@@ -88,13 +88,13 @@ shadow_size = 18
 default_font = ExtResource("1_font")
 default_font_size = 22
 Button/colors/font_color = Color(0.858824, 0.956863, 0.890196, 1)
+Button/colors/font_focus_color = Color(0.858824, 0.956863, 0.890196, 1)
 Button/colors/font_hover_color = Color(1, 1, 1, 1)
 Button/colors/font_pressed_color = Color(0.678431, 0.960784, 0.74902, 1)
-Button/colors/font_focus_color = Color(0.858824, 0.956863, 0.890196, 1)
 Button/font_sizes/font_size = 26
-Button/styles/normal = SubResource("btn_normal")
-Button/styles/hover = SubResource("btn_hover")
-Button/styles/pressed = SubResource("btn_pressed")
 Button/styles/focus = SubResource("btn_focus")
+Button/styles/hover = SubResource("btn_hover")
+Button/styles/normal = SubResource("btn_normal")
+Button/styles/pressed = SubResource("btn_pressed")
 Label/colors/font_color = Color(0.898039, 0.945098, 0.980392, 1)
 Panel/styles/panel = SubResource("panel_card")
