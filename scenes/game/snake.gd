@@ -3,8 +3,8 @@ extends Node2D
 
 const Grid := preload("res://scripts/grid_defs.gd")
 
-const HEAD_COLOR := Color(0.360784, 0.964706, 0.596078)
-const TAIL_COLOR := Color(0.129412, 0.560784, 0.352941)
+const HEAD_COLOR := Color(1.0, 0.42, 0.42)
+const TAIL_COLOR := Color(0.545098, 0.117647, 0.117647)
 const EYE_COLOR := Color(0.0431373, 0.0705882, 0.0941176)
 
 var body: Array[Vector2i] = []
